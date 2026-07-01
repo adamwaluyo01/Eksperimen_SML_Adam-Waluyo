@@ -1,0 +1,37 @@
+{
+  "raw_path": "/Users/gomdamn/Downloads/Eksperimen_SML_Adam-Waluyo/namadataset_raw/customer_churn_raw.csv",
+  "n_raw_rows": 1008,
+  "n_clean_rows": 1000,
+  "n_train_rows": 800,
+  "n_test_rows": 200,
+  "target_column": "churn",
+  "numeric_features": [
+    "senior_citizen",
+    "tenure",
+    "monthly_charges",
+    "total_charges"
+  ],
+  "categorical_features": [
+    "gender",
+    "partner",
+    "dependents",
+    "phone_service",
+    "multiple_lines",
+    "internet_service",
+    "online_security",
+    "online_backup",
+    "device_protection",
+    "tech_support",
+    "streaming_tv",
+    "streaming_movies",
+    "contract",
+    "paperless_billing",
+    "payment_method"
+  ],
+  "output_files": {
+    "train": "/Users/gomdamn/Downloads/Eksperimen_SML_Adam-Waluyo/preprocessing/namadataset_preprocessing/train_preprocessed.csv",
+    "test": "/Users/gomdamn/Downloads/Eksperimen_SML_Adam-Waluyo/preprocessing/namadataset_preprocessing/test_preprocessed.csv",
+    "full": "/Users/gomdamn/Downloads/Eksperimen_SML_Adam-Waluyo/preprocessing/namadataset_preprocessing/customer_churn_preprocessed.csv",
+    "preprocessor": "/Users/gomdamn/Downloads/Eksperimen_SML_Adam-Waluyo/preprocessing/namadataset_preprocessing/preprocessor.joblib"
+  }
+}
